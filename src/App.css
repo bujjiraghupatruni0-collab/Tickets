@@ -1,0 +1,90 @@
+/* App container */
+.app {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Header */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 30px;
+}
+
+/* Seat grid */
+.seat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 70px);
+  gap: 12px;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+/* Base seat style */
+.seat {
+  padding: 15px;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 14px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Available seat */
+.available {
+  background-color: green;
+}
+
+/* Selected seat */
+.selected {
+  background-color: orange;
+}
+
+/* Booked seat */
+.booked {
+  background-color: red;
+  cursor: not-allowed;
+}
+
+/* Hover effect */
+.seat:hover:not(.booked) {
+  transform: scale(1.1);
+}
+
+/* Footer */
+.footer {
+  margin-top: 20px;
+}
+
+/* Total price */
+.total {
+  font-size: 18px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+/* Book button */
+.book-button {
+  padding: 10px 20px;
+  font-size: 16px;
+  background-color: blue;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* Disabled button */
+.book-button:disabled {
+  background-color: gray;
+  cursor: not-allowed;
+}
